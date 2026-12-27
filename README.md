@@ -3,7 +3,7 @@
 
 An independent product strategy and design exercise exploring proactive AI capabilities within Gemini.
 
-![Gemini Proactive Mobile UI](mockups/Gemini_Proactive_Mobile_Mockups.png)
+![Gemini Proactive Mobile UI](./Mockups/Gemini_Proactive_Mobile_Mockups.png)
 
 ## Problem Statement
 
@@ -23,10 +23,11 @@ This case study explores how a proactive AI workspace could help users configure
 
 ## Project Deliverables
 
-- [Product Requirements Document (PRD)](docs/Gemini_Proactive_PRD.docx)
-- [Mobile UI Mockups](mockups/)
+- [Product Requirements Document (PDF)](./Docs/Gemini_Proactive_PRD.pdf)
+- [High-Fidelity Mobile UI Mockups](./Mockups/)
+- [UI Storyboard](./Mockups/Gemini_Proactive_UI_Storyboard.png)
 - [Interactive Prototype](https://avmalla.github.io/gemini-proactive-case-study/)
-
+  
 ## Product and Technical Considerations
 
 - Product discovery and MVP prioritization
